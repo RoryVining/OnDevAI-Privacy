@@ -7,7 +7,7 @@ permalink: /privacy-policy/
 
 **Effective date:** 14 November 2026
 **App:** OnDevAI (Android package `com.ondevai.app`)
-**Developer / controller:** FastcommData Solutions, QLD, Australia
+**Developer / controller:** Fastcomm Data Solutions, QLD, Australia
 **Contact:** romega_x@orica.com
 
 ## 1. Summary
